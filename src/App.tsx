@@ -368,7 +368,7 @@ export default function App() {
             href="#overview"
             className="font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded"
           >
-            ClearSky
+            Air Scope
           </a>
 
           <nav
@@ -683,7 +683,7 @@ export default function App() {
       <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 mt-12 transition-colors">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span className="font-medium text-slate-700 dark:text-slate-200">ClearSky</span>
+            <span className="font-medium text-slate-700 dark:text-slate-200">Air Scope</span>
             <span aria-hidden="true">·</span>
             <span>Open to everyone, no sign-in required</span>
             <span aria-hidden="true">·</span>
