@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AlertCircle, LocateFixed, Loader2, Monitor, Moon, Sun } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { DEFAULT_CITY, DEFAULT_WORLD_CITIES } from './data/cities';
 import type {
   AqiScale,
@@ -702,6 +703,7 @@ export default function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
