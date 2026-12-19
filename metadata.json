@@ -1,0 +1,6 @@
+{
+  "name": "ClearSky — Global Weather & AQI",
+  "description": "Check live weather conditions, air quality index (AQI), and pollutant levels for any city worldwide. Free and open to everyone with no sign-in required.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
